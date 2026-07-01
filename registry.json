@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ht182400-creator/easyagent-plugins/main/registry-schema.json",
+  "version": "1.0.0",
+  "lastUpdated": "2026-07-01T18:43:00Z",
+  "plugins": [
+    {
+      "id": "easyagent-plugin-obsidian-doc-viewer",
+      "name": "Obsidian 文档浏览器",
+      "author": "ht182400-creator",
+      "description": "Obsidian 风格 Markdown 文档浏览器，支持目录树、D3 关系图谱、WikiLink 解析、全文搜索、知识库索引",
+      "repo": "https://github.com/ht182400-creator/easyagent-plugin-obsidian-doc-viewer",
+      "version": "0.1.0",
+      "category": "documentation",
+      "tags": ["markdown", "obsidian", "doc-viewer", "graph", "knowledge-base"],
+      "minEasyAgentVersion": "0.7.0",
+      "verified": true
+    }
+  ]
+}
